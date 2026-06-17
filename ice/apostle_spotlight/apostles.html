@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apostles Spotlights</title>
+    <style>
+        body{
+            background: #e8eced;
+            display: grid;
+            grid-template-columns: repeat(5, 1fr)
+        }
+        #box{
+            border: solid #000000 5px;
+            border-radius: 50px;
+            background-image: url("images/christus.webp");
+            background-size: cover;
+            width: 1000px;
+            grid-column: 2 / 5;
+            display: grid;
+            grid-template-rows: 50px repeat(5, 1fr) 50px
+        }
+        .spotlight{
+            border: solid #ffffff 7px;
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            overflow: hidden
+        }
+        .spotlight img{
+            width: 80px
+        }
+        .first_pres{
+            width: 100px;
+            height: 100px
+        }
+        .first_pres img{
+            width: 100px
+        }
+        .prophet{
+            width: 120px;
+            height: 120px
+        }
+        .prophet img{
+            width: 120px
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+        <center>
+        <h1 style="color: white">First Presidency</h1>
+        </center>
+        <div class="spotlight first_pres">
+            <img src="images/eyring.webp" alt="President Eyring">
+        </div>
+        <div class="spotlight prophet">
+            <img src="images/oaks.webp" alt="President Oaks">
+        </div>
+        <div class="spotlight first_pres">
+            <img src="images/christofferson.webp" alt="President Christofferson">
+        </div>
+        <center>
+        <h2 style="color: white">Quorum of the Twelve Apostles</h2>
+        </center>
+        <div class="spotlight">
+            <img src="images/bednar.webp" alt="Elder Bednar">
+        </div>
+    </div>
+</body>
+</html>

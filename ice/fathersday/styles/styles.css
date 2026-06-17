@@ -1,0 +1,44 @@
+body {
+    background-color: #ffaa66;
+}
+
+#wrapper {
+    border: solid #aa3300 4px;
+    width: 967px;
+    margin: auto;
+    background: white;
+}
+
+section {
+    width: 967px;
+}
+
+h2 {
+    background: linear-gradient(to right, #990000, white);
+    width: 450px;
+    padding: 0px 50px;
+    color: white;
+}
+
+img {
+    width: 667px;
+    margin: 20px 150px;
+    border: solid #aa3300 5px;
+}
+
+h1 {
+    background: linear-gradient(to right, #990000, white);
+    width: 700px;
+    padding: 0px 50px;
+    color: white;
+    font-size: 50px
+}
+
+footer{
+    background-color: #ffaa99;
+    padding: 10px;
+}
+
+ul{
+    background-color: #ffaa99;
+}
